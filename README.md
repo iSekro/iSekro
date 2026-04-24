@@ -1,0 +1,2 @@
+# iSekro
+yo mismo xd
